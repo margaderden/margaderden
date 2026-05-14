@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=589ce0&center=true&vCenter=true&width=900&lines=Initializing+Profile+.+.+.;Access+Granted;Backend+Engineer;Distributed+Systems+Architect;Building+Scalable+Infrastructure;WELCOME :) " />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=589ce0&center=true&vCenter=true&width=900&lines=Initializing+Profile+.+.+.;Access+Granted;Backend+Engineer;Distributed+Systems+Architect;Building+Scalable+Infrastructure;WELCOME+:)" />
 
 </div>
 
@@ -30,7 +30,7 @@ Status        : Building production-grade platforms
 # stack.trace()
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,ts,js,go,spring,nodejs,express,fastapi,postgres,mysql,redis,mongodb,docker,kubernetes,nginx,aws,react,nextjs,tailwind,linux,git" />
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,spring,nodejs,express,fastapi,postgres,mysql,redis,docker,kubernetes,nginx,react,nextjs,tailwind,linux,git" />
 </p>
 
 ---
@@ -40,17 +40,15 @@ Status        : Building production-grade platforms
 ```yaml
 backend:
   - Spring Boot
+  - Quarkus
   - FastAPI
+  - Flask
   - Express.js
-  - REST APIs
-  - WebSocket Services
-  - Payment Integrations
 
 database:
   - PostgreSQL
   - MySQL
   - Redis
-  - MongoDB
 
 devops:
   - Docker
